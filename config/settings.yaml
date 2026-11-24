@@ -1,0 +1,21 @@
+# Documented project paths and parameters (existing notebooks do NOT consume this file yet).
+seed: 42
+paths:
+  raw_dataset: data/RC+Health+Care+Data-20180820.xlsx   # local only; NEVER commit
+  audited_data: data/processed/checkpoint2_audited_unimputed.csv.gz  # local only
+  split_manifest: data/processed/01_patient_split_manifest_AUDIT_ONLY.csv.gz  # local only
+  model_ready_dir: data/processed/Model_Ready_Files  # local only
+  results_tables: results/tables
+  results_figures: results/figures
+survival:
+  interval_bounds_years: [0.0, 2.0, 2.5, 3.0, 4.0, .inf]
+training_example_from_07_diafed_notebook:
+  rounds: 6
+  local_epochs: 1
+  batch_size: 1024
+  learning_rate: 0.005
+  seeds: [42, 123, 2026, 77, 31415]
+  anchor_count: 1024
+  distillation_epochs: 1
+  distillation_learning_rate: 0.002
+# Other experiments can use different values: source notebook cells remain authoritative.
