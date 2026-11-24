@@ -1,0 +1,10 @@
+clients,protocol,elements_per_client_per_direction_per_round,precision_bytes,rounds,uplink_MB,downlink_MB,total_MB
+5,FedAvg weights,1537,4,6,0.18444,0.18444,0.36888
+5,DiaFed actual scalar anchor logits (1024),1024,4,6,0.12288,0.12288,0.24576
+5,Illustrative 5-logits-per-anchor alternative,5120,4,6,0.6144,0.6144,1.2288
+10,FedAvg weights,1537,4,6,0.36888,0.36888,0.73776
+10,DiaFed actual scalar anchor logits (1024),1024,4,6,0.24576,0.24576,0.49152
+10,Illustrative 5-logits-per-anchor alternative,5120,4,6,1.2288,1.2288,2.4576
+15,FedAvg weights,1537,4,6,0.55332,0.55332,1.10664
+15,DiaFed actual scalar anchor logits (1024),1024,4,6,0.36864,0.36864,0.73728
+15,Illustrative 5-logits-per-anchor alternative,5120,4,6,1.8432,1.8432,3.6864

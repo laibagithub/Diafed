@@ -1,0 +1,11 @@
+Client,Patients,Features not routinely recorded (≥40% missing),Count ≥40%,Features not routinely recorded (≥60% missing),Count ≥60%,Features not routinely recorded (≥80% missing),Count ≥80%,Features not routinely recorded (≥90% missing),Count ≥90%,Features not routinely recorded (≥95% missing),Count ≥95%
+POOLED_SMALL_SITES,10485,"hdl, ldl, ast, smoking, drinking",5,"ast, smoking, drinking",3,None,0,None,0,None,0
+SITE_11,7811,"hdl, ldl, ast, smoking, drinking",5,"smoking, drinking",2,"smoking, drinking",2,"smoking, drinking",2,None,0
+SITE_13,6738,"ast, smoking, drinking",3,ast,1,None,0,None,0,None,0
+SITE_2,32243,"hdl, ldl, ast, smoking, drinking",5,"ast, smoking, drinking",3,"smoking, drinking",2,None,0,None,0
+SITE_3,22208,"hdl, ldl, ast",3,ast,1,None,0,None,0,None,0
+SITE_4,21926,"ast, smoking, drinking",3,"ast, smoking, drinking",3,"smoking, drinking",2,None,0,None,0
+SITE_5,51190,"hdl, smoking, drinking",3,"smoking, drinking",2,"smoking, drinking",2,None,0,None,0
+SITE_7,17104,"hdl, ldl, ast, smoking, drinking",5,"ast, smoking, drinking",3,"ast, smoking, drinking",3,"smoking, drinking",2,"smoking, drinking",2
+SITE_8,19056,"hdl, ldl, ast",3,ast,1,None,0,None,0,None,0
+SITE_9,23053,"hdl, ldl, ast, smoking, drinking",5,"ast, smoking, drinking",3,"smoking, drinking",2,None,0,None,0

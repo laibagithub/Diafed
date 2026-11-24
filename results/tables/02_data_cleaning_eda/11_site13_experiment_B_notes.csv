@@ -1,0 +1,6 @@
+Item,Result
+SITE_13 follow-up profile,"N=6,738; events=106; mean=2.514 years; median=2.339 years; >=3 years=1,960"
+Experiment B implication,"Held-out SITE_13 has shorter exposure to diagnosis; compare models using the same observed-follow-up label, report follow-up distribution; do not call this fixed 3-year risk."
+Sensitivity caveat,At-least-3-years follow-up selection is not an exactly-three-year outcome; onset dates unavailable. Assess longer-followup subset as robustness analysis.
+Held-out site handling,"Do not use SITE_13 or SITE_5 data for training-side imputation, scaling, threshold tuning, or model selection."
+Future Checkpoint 3,"Compare SITE_13 and SITE_5 test metrics, follow-up differences and event rates; consider time-to-event methods only if onset times can be established."

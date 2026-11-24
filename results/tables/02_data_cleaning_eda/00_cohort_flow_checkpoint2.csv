@@ -1,0 +1,7 @@
+Stage,Patients
+Original release,211833
+Excluded for invalid core data (all reasons),19
+Excluded specifically for FPG <2.5,19
+Retained after Checkpoint 2 core checks,211814
+BMI values recalculated (patient retained),10
+BMI values blanked (patient retained),0

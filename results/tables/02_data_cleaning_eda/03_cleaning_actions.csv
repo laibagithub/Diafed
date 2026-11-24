@@ -1,0 +1,19 @@
+Feature,Changed nonmissing values to missing
+height_cm,0
+weight_kg,0
+bmi,0
+sbp,0
+dbp,0
+cholesterol,0
+triglycerides,859
+hdl,102
+ldl,1
+alt,2
+ast,1
+bun,0
+creatinine,0
+final_fpg,0
+smoking,0
+drinking,0
+family_history,0
+bmi_recalculated,0

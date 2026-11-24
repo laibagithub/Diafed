@@ -1,0 +1,86 @@
+Threshold missing %,Feature,Original sites ≥ threshold,Count of six sites,Pooled interpretation
+40,height_cm,None,0,Available at all six
+40,weight_kg,None,0,Available at all six
+40,bmi,None,0,Available at all six
+40,sbp,None,0,Available at all six
+40,dbp,None,0,Available at all six
+40,baseline_fpg,None,0,Available at all six
+40,cholesterol,None,0,Available at all six
+40,triglycerides,None,0,Available at all six
+40,hdl,"6, 14",2,Mixed across original sites
+40,ldl,"6, 14",2,Mixed across original sites
+40,alt,None,0,Available at all six
+40,ast,"0, 6, 10, 12, 14, 16",6,Consistently unavailable (all six)
+40,bun,None,0,Available at all six
+40,creatinine,None,0,Available at all six
+40,smoking,"0, 6, 12, 14",4,Mixed across original sites
+40,drinking,"0, 6, 12, 14",4,Mixed across original sites
+40,family_history,None,0,Available at all six
+60,height_cm,None,0,Available at all six
+60,weight_kg,None,0,Available at all six
+60,bmi,None,0,Available at all six
+60,sbp,None,0,Available at all six
+60,dbp,None,0,Available at all six
+60,baseline_fpg,None,0,Available at all six
+60,cholesterol,None,0,Available at all six
+60,triglycerides,None,0,Available at all six
+60,hdl,6,1,Mixed across original sites
+60,ldl,6,1,Mixed across original sites
+60,alt,None,0,Available at all six
+60,ast,"0, 6, 16",3,Mixed across original sites
+60,bun,None,0,Available at all six
+60,creatinine,None,0,Available at all six
+60,smoking,"6, 12, 14",3,Mixed across original sites
+60,drinking,"6, 12, 14",3,Mixed across original sites
+60,family_history,None,0,Available at all six
+80,height_cm,None,0,Available at all six
+80,weight_kg,None,0,Available at all six
+80,bmi,None,0,Available at all six
+80,sbp,None,0,Available at all six
+80,dbp,None,0,Available at all six
+80,baseline_fpg,None,0,Available at all six
+80,cholesterol,None,0,Available at all six
+80,triglycerides,None,0,Available at all six
+80,hdl,None,0,Available at all six
+80,ldl,None,0,Available at all six
+80,alt,None,0,Available at all six
+80,ast,6,1,Mixed across original sites
+80,bun,None,0,Available at all six
+80,creatinine,None,0,Available at all six
+80,smoking,"6, 12, 14",3,Mixed across original sites
+80,drinking,"6, 12, 14",3,Mixed across original sites
+80,family_history,None,0,Available at all six
+90,height_cm,None,0,Available at all six
+90,weight_kg,None,0,Available at all six
+90,bmi,None,0,Available at all six
+90,sbp,None,0,Available at all six
+90,dbp,None,0,Available at all six
+90,baseline_fpg,None,0,Available at all six
+90,cholesterol,None,0,Available at all six
+90,triglycerides,None,0,Available at all six
+90,hdl,None,0,Available at all six
+90,ldl,None,0,Available at all six
+90,alt,None,0,Available at all six
+90,ast,6,1,Mixed across original sites
+90,bun,None,0,Available at all six
+90,creatinine,None,0,Available at all six
+90,smoking,"6, 12, 14",3,Mixed across original sites
+90,drinking,"6, 12, 14",3,Mixed across original sites
+90,family_history,None,0,Available at all six
+95,height_cm,None,0,Available at all six
+95,weight_kg,None,0,Available at all six
+95,bmi,None,0,Available at all six
+95,sbp,None,0,Available at all six
+95,dbp,None,0,Available at all six
+95,baseline_fpg,None,0,Available at all six
+95,cholesterol,None,0,Available at all six
+95,triglycerides,None,0,Available at all six
+95,hdl,None,0,Available at all six
+95,ldl,None,0,Available at all six
+95,alt,None,0,Available at all six
+95,ast,None,0,Available at all six
+95,bun,None,0,Available at all six
+95,creatinine,None,0,Available at all six
+95,smoking,"6, 14",2,Mixed across original sites
+95,drinking,"6, 14",2,Mixed across original sites
+95,family_history,None,0,Available at all six

@@ -1,0 +1,10 @@
+Feature,Zero values,Minimum,Maximum
+baseline_fpg,0,0.59,6.99
+triglycerides,860,0.0,32.64
+alt,2,0.0,1508.4
+hdl,102,0.0,10.4
+ldl,1,0.0,10.07
+cholesterol,0,0.02,17.84
+ast,1,0.0,1026.2
+bun,0,0.1,29.4
+creatinine,0,13.0,1116.6
