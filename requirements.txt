@@ -1,0 +1,17 @@
+# Reproducibility starter pins — only Flower/protobuf/grpc entries were observed
+# explicitly pinned in original notebook %pip cells. Other versions are proposed
+# and MUST be validated against the original Colab/Jupyter runtime.
+flwr[simulation]==1.24.0
+protobuf==6.33.5
+grpcio-health-checking==1.78.0
+bottleneck==1.5.0
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+matplotlib==3.9.2
+scikit-learn==1.5.2
+lifelines==0.30.0
+torch==2.5.1
+openpyxl==3.1.5
+ipykernel==6.29.5
+PyYAML==6.0.2
