@@ -1,0 +1,151 @@
+# Packaging audit (automatic; requires manual review)
+
+## Notebook output filtering
+
+- 01_followup_audit.ipynb: original outputs 25; removed 2; retained 23
+- 02_data_cleaning_eda.ipynb: original outputs 26; removed 2; retained 24
+- 03_client_preparation.ipynb: original outputs 44; removed 0; retained 44
+- 12_bootstrap_scalability.ipynb: original outputs 53; removed 2; retained 51
+- 10_fixed_3year.ipynb: original outputs 32; removed 1; retained 31
+- 08b_data_scarcity_early_stopping.ipynb: original outputs 20; removed 1; retained 19
+- 09_core_features.ipynb: original outputs 41; removed 1; retained 40
+- 08_data_scarcity.ipynb: original outputs 20; removed 2; retained 18
+- 11_no_pooled_client.ipynb: original outputs 62; removed 2; retained 60
+- 04_survival_fedavg_and_baselines.ipynb: original outputs 58; removed 1; retained 57
+- 06_feature_heterogeneity.ipynb: original outputs 137; removed 1; retained 136
+- 07_diafed.ipynb: original outputs 34; removed 1; retained 33
+
+## Included external results
+
+- `results/tables/12_bootstrap_scalability/02_interval_expansion_audit.csv`
+- `results/tables/12_bootstrap_scalability/02_paired_bootstrap_descriptive_summary.csv`
+- `results/tables/12_bootstrap_scalability/03_communication_cost_formula.csv`
+- `results/tables/12_bootstrap_scalability/04_five_client_group_mapping.csv`
+- `results/tables/12_bootstrap_scalability/06_scalability_flower_round_trace.csv`
+- `results/tables/12_bootstrap_scalability/07_scalability_supervisor_summary.csv`
+- `results/tables/10_fixed_3year/03_flower_round_audit.csv`
+- `results/tables/10_fixed_3year/01_followup_and_3y_selection_audit.csv`
+- `results/tables/10_fixed_3year/01_fixed3y_eligibility_per_split.csv`
+- `results/figures/10_fixed_3year/06_fixed3y_site_calibration.png`
+- `results/figures/10_fixed_3year/05_fixed3y_per_site_AUC.png`
+- `results/tables/09_core_features/08_unseen_sites_separately.csv`
+- `results/tables/09_core_features/01_followup_and_3y_selection_audit.csv`
+- `results/tables/09_core_features/01_union_schema_alignment_audit.csv`
+- `results/tables/09_core_features/05_core_training_counts.csv`
+- `results/tables/09_core_features/02_core_ablation_audit.csv`
+- `results/tables/09_core_features/07_supervisor_summary.csv`
+- `results/tables/09_core_features/04_flower_training_trace.csv`
+- `results/figures/08b_data_scarcity_early_stopping/07_c_index_mean_three_clients.png`
+- `results/tables/08b_data_scarcity_early_stopping/06_paired_seed_difference_summary.csv`
+- `results/tables/08b_data_scarcity_early_stopping/09_local_validation_loss_history.csv`
+- `results/tables/08b_data_scarcity_early_stopping/08_local_early_stopping_audit.csv`
+- `results/tables/08b_data_scarcity_early_stopping/04_supervisor_per_client_summary_5seeds.csv`
+- `results/tables/08b_data_scarcity_early_stopping/01_training_sample_counts.csv`
+- `results/figures/08b_data_scarcity_early_stopping/07_auc3_mean_three_clients.png`
+- `results/tables/08b_data_scarcity_early_stopping/01_union_schema_alignment_audit.csv`
+- `results/tables/08b_data_scarcity_early_stopping/01_followup_and_3y_selection_audit.csv`
+- `results/tables/08b_data_scarcity_early_stopping/05_seed_paired_model_differences.csv`
+- `results/figures/08_data_scarcity/07_c_index_mean_three_clients.png`
+- `results/tables/08_data_scarcity/06_paired_seed_difference_summary.csv`
+- `results/tables/08_data_scarcity/01_union_schema_alignment_audit.csv`
+- `results/tables/08_data_scarcity/05_seed_paired_model_differences.csv`
+- `results/figures/08_data_scarcity/07_auc3_mean_three_clients.png`
+- `results/tables/08_data_scarcity/04_supervisor_per_client_summary_5seeds.csv`
+- `results/tables/08_data_scarcity/01_followup_and_3y_selection_audit.csv`
+- `results/tables/08_data_scarcity/01_training_sample_counts.csv`
+- `results/figures/11_no_pooled_client/08_A_all_10_c_index_mean.png`
+- `results/figures/11_no_pooled_client/08_B_8_plus_2_unseen_c_index_mean.png`
+- `results/tables/11_no_pooled_client/01_followup_and_3y_selection_audit.csv`
+- `results/figures/11_no_pooled_client/08_B_8_plus_2_unseen_auc_3y_ipcw_mean.png`
+- `results/tables/11_no_pooled_client/03_stage1_flower_trace.csv`
+- `results/tables/11_no_pooled_client/02_interval_expansion_audit.csv`
+- `results/figures/11_no_pooled_client/08_A_all_10_auc_3y_ipcw_mean.png`
+- `results/tables/04_survival_fedavg_and_baselines/01_followup_and_3y_selection_audit.csv`
+- `results/figures/04_survival_fedavg_and_baselines/08_B_8_plus_2_unseen_auc_3y_ipcw_mean.png`
+- `results/tables/04_survival_fedavg_and_baselines/02_interval_expansion_audit.csv`
+- `results/figures/04_survival_fedavg_and_baselines/08_A_all_10_c_index_mean.png`
+- `results/figures/04_survival_fedavg_and_baselines/08_B_8_plus_2_unseen_c_index_mean.png`
+- `results/figures/04_survival_fedavg_and_baselines/08_A_all_10_auc_3y_ipcw_mean.png`
+- `results/tables/04_survival_fedavg_and_baselines/03_stage1_flower_trace.csv`
+- `results/tables/06_feature_heterogeneity/05_stage2_supervisor_summary.csv`
+- `results/tables/06_feature_heterogeneity/01_union_schema_alignment_audit.csv`
+- `results/tables/06_feature_heterogeneity/02_stage2_training_counts.csv`
+- `results/tables/06_feature_heterogeneity/01_followup_and_3y_selection_audit.csv`
+- `results/tables/06_feature_heterogeneity/03_stage2_flower_trace.csv`
+- `results/tables/07_diafed/01_union_schema_alignment_audit.csv`
+- `results/tables/07_diafed/01_client_architecture_audit.csv`
+- `results/tables/07_diafed/01_followup_and_3y_selection_audit.csv`
+- `results/tables/07_diafed/01_anchor_covariance_audit.csv`
+- `results/figures/07_diafed/A_all_10_stage3_comparison.png`
+- `results/tables/07_diafed/06_paired_seed_differences.csv`
+- `results/figures/07_diafed/B_8_plus_2_unseen_stage3_comparison.png`
+- `results/tables/07_diafed/02_stage3_flower_trace.csv`
+- `results/tables/02_data_cleaning_eda/00_cohort_flow_checkpoint2.csv`
+- `results/tables/02_data_cleaning_eda/01_invalid_value_audit.csv`
+- `results/tables/02_data_cleaning_eda/02_zero_and_extreme_values.csv`
+- `results/tables/02_data_cleaning_eda/03_cleaning_actions.csv`
+- `results/tables/02_data_cleaning_eda/04_missingness_pairs.csv`
+- `results/figures/02_data_cleaning_eda/05_pooled_site_event_rates_graph.png`
+- `results/figures/02_data_cleaning_eda/05_pooled_site_followup_graph.png`
+- `results/tables/02_data_cleaning_eda/05_pooled_six_sites.csv`
+- `results/figures/02_data_cleaning_eda/06_all_client_feature_missingness.png`
+- `results/tables/02_data_cleaning_eda/06_client_feature_missingness_percent.csv`
+- `results/tables/02_data_cleaning_eda/07_largest_availability_gaps.csv`
+- `results/tables/02_data_cleaning_eda/08_availability_threshold_comparison.csv`
+- `results/figures/02_data_cleaning_eda/08_availability_threshold_comparison_graph.png`
+- `results/tables/02_data_cleaning_eda/09_pooled_client_feature_availability.csv`
+- `results/tables/02_data_cleaning_eda/09_six_site_feature_missingness.csv`
+- `results/tables/02_data_cleaning_eda/10_client_followup_reference.csv`
+- `results/tables/02_data_cleaning_eda/11_site13_experiment_B_notes.csv`
+- `results/figures/01_followup_audit/Checkpoint_1_cell11_output02.png`
+- `results/figures/01_followup_audit/Checkpoint_1_cell13_output03.png`
+
+## Excluded external results (examples and reasons)
+
+- `00_settings.json` — not CSV/PNG
+- `01_stage1_patient_paired_bootstrap_1000.csv` — patient-level or resampled individual rows
+- `02_diafed_paired_bootstrap_limitations.txt` — not CSV/PNG
+- `03_communication_assumptions.txt` — not CSV/PNG
+- `05_scalability_per_seed.csv` — sensitive column
+- `README_supervisor.txt` — not CSV/PNG
+- `04_fixed3y_client_summary.csv` — sensitive column
+- `00_settings.json` — not CSV/PNG
+- `07_final_settings.json` — not CSV/PNG
+- `02_fixed3y_per_client_5seed.csv` — sensitive column
+- `README.txt` — not CSV/PNG
+- `DiaFed_Survival_CoreOnly_Results/00_core_settings.json` — not CSV/PNG
+- `DiaFed_Survival_CoreOnly_Results/00_settings.json` — not CSV/PNG
+- `DiaFed_Survival_CoreOnly_Results/06_paired_core_vs_full_per_client_seed.csv` — sensitive column
+- `DiaFed_Survival_CoreOnly_Results/README.txt` — not CSV/PNG
+- `DiaFed_Survival_CoreOnly_Results/01_core_feature_list.json` — not CSV/PNG
+- `DiaFed_Survival_CoreOnly_Results/03_core_per_client_seed_metrics.csv` — sensitive column
+- `DiaFed_Survival_LocalOnly_Scarcity_EarlyStop_Results/00_settings.json` — not CSV/PNG
+- `DiaFed_Survival_LocalOnly_Scarcity_EarlyStop_Results/03_local_only_vs_existing_fedavg_all_seed_metrics.csv` — sensitive column
+- `DiaFed_Survival_LocalOnly_Scarcity_EarlyStop_Results/README.txt` — not CSV/PNG
+- `DiaFed_Survival_LocalOnly_Scarcity_EarlyStop_Results/02_local_only_per_client_seed_metrics.csv` — sensitive column
+- `DiaFed_Survival_LocalOnly_Scarcity_Results/README.txt` — not CSV/PNG
+- `DiaFed_Survival_LocalOnly_Scarcity_Results/02_local_only_per_client_seed_metrics.csv` — sensitive column
+- `DiaFed_Survival_LocalOnly_Scarcity_Results/03_local_only_vs_existing_fedavg_all_seed_metrics.csv` — sensitive column
+- `DiaFed_Survival_LocalOnly_Scarcity_Results/00_settings.json` — not CSV/PNG
+- `04_stage1_per_client_5seed_metrics.csv` — sensitive column
+- `README_supervisor.txt` — not CSV/PNG
+- `00_settings.json` — not CSV/PNG
+- `07_stage1_per_client_summary_5seed.csv` — sensitive column
+- `06_stage1_method_summary_5seed.csv` — sensitive column
+- `00_settings.json` — not CSV/PNG
+- `06_stage1_method_summary_5seed.csv` — sensitive column
+- `README_supervisor.txt` — not CSV/PNG
+- `04_stage1_per_client_5seed_metrics.csv` — sensitive column
+- `05_stage1_patient_3y_risks_AUDIT_ONLY.csv.gz` — not CSV/PNG
+- `07_stage1_per_client_summary_5seed.csv` — sensitive column
+- `DiaFed_Survival_Stage2_Union_Masks_Results/00_stage2_settings.json` — not CSV/PNG
+- `DiaFed_Survival_Stage2_Union_Masks_Results/04_stage2_per_client_seed_metrics.csv` — sensitive column
+- `DiaFed_Survival_Stage2_Union_Masks_Results/00_settings.json` — not CSV/PNG
+- `04_combined_head_to_head.csv` — sensitive column
+- `00_stage3_settings.json` — not CSV/PNG
+- `05_supervisor_stage3_summary.csv` — sensitive column
+- `07_supervisor_interpretation.txt` — not CSV/PNG
+- `03_stage3_per_client_seed_metrics.csv` — sensitive column
+- `01_excluded_core_patients.csv` — review/patient-level
+- `02_bmi_10_patient_review.csv` — review/patient-level
+- `02_low_fpg_review.csv` — review/patient-level
